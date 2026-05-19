@@ -1,0 +1,10 @@
+ Git is a distributed version control system used to track changes in code and collaborate on software projects.
+
+In simple terms:
+
+It keeps a history of your files.
+It lets you go back to older versions if you break something.
+Multiple people can work on the same project without constantly overwriting each other’s work.
+It’s the foundation of platforms like GitHub, GitLab, and Bitbucket.
+
+Think of Git like a “save system” for programming projects — but far more powerful than normal file
